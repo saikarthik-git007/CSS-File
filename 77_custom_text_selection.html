@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Text Selection</title>
+    <!--<link rel="stylesheet" href="CSS_File/77_style.css">-->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400; 500;600;700;800&display=swap');
+
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            box-sizing: border-box;
+        }
+
+        body{
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+        }
+
+        h3{
+            font-size: 22px;
+            font-weight: normal;
+        }
+
+        p{
+            padding: 10px;
+            text-align: justify;
+        }
+
+        ::selection{
+            background-color: #c0392b;
+            color: #fff;
+        }
+
+        .select::selection{
+            background-color: #27ae60;
+            color: #fff;
+        }
+
+        h1{
+            user-select: none;
+        }
+    </style>
+</head>
+<body>
+    <h3>Custom Text Selection</h3>
+    <p class="select">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti eum nulla sequi ex? A quae voluptatem atque rem sapiente cupiditate eligendi? Aliquam odit eligendi placeat minus commodi sed facilis aut.</p>
+    <h1>Tixon</h1>
+</body>
+</html>

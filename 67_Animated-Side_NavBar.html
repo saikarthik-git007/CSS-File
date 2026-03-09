@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated-side Navigation Bar</title>
+    <!--<link rel="stylesheet" href="CSS_File/67_style.css">-->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400; 500;600;700;800&display=swap');
+
+        *{
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            margin-top: 50px;
+        }
+
+        .header{
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 50px;
+            background-color: red;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 10px;
+        }
+
+        .logo{
+            font-size: 20px;
+            font-weight: 500;
+            color: white;
+        }
+
+        .header button{
+            width: 50px;
+            flex-shrink: 0;
+            font-size: 30px;
+            background: none;
+            border: none;
+            outline: none;
+            color: white;
+            cursor: pointer;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            gap: 5px;
+            align-items: center;
+        }
+
+        .bar{
+            width: 100%;
+            height: 3px;
+            background-color: #fff;
+            border-radius: 10px;
+        }
+
+        .links{
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 2;
+            height: 100vh;
+            width: 250px;
+            background-color: #fff;
+        }
+
+        .link{
+            display: flex;
+            padding: 17px 15px;
+            align-items: center;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .link.active,
+        .link:hover{
+            color: red;
+            background-color: #eee;
+        }
+
+        .links{
+            transform: translateX(-250px);
+            transition: 0.5s;
+        }
+
+        .content{
+            padding: 10px;
+        }
+
+        .open .links{
+            transform: translateX(0px);
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        .nav-overlay{
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: rgba(0,0,0,0.2);
+            backdrop-filter: blur(2px);
+            visibility: hidden;
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+        .open .nav-overlay{
+            visibility: visible;
+            opacity: 1;
+}
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">Tixon</div>
+        <button id="btnNav" type="button">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </div>
+    <div class="side-nav">
+        <div class="links">
+            <a href="#" class="link active">Home</a>
+            <a href="#" class="link">Product</a>
+            <a href="#" class="link">Contact</a>
+            <a href="#" class="link">Download</a>
+        </div>
+        <div class="nav-overlay">
+
+        </div>
+    </div>
+    <div class="content">
+        <h3>Page Title</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque beatae ut ad iste quam perferendis exercitationem. Explicabo quidem perspiciatis quis maiores nobis. Facilis et, rerum quidem alias cum eius sint quibusdam aliquid earum dolor dicta vel magnam officia distinctio quisquam. Reprehenderit aliquid repellat error architecto veritatis! Tenetur praesentium, ullam velit in quis similique minus doloribus illo provident quo adipisci distinctio ducimus repellendus animi accusamus dolorum neque. Veniam enim cupiditate deleniti omnis explicabo! Cum porro officia repudiandae voluptates? Neque quidem enim praesentium ipsum veritatis asperiores cum libero eveniet est ab molestiae voluptas exercitationem vel corporis perferendis facere facilis nisi ut debitis assumenda, odit repudiandae. Explicabo provident modi dolores reiciendis nam dignissimos ea vitae dolor minus voluptatem odio dolorum obcaecati rem deleniti earum beatae inventore perferendis, alias ullam aliquid? Alias iste molestiae earum explicabo distinctio vero dolorum, odio aperiam sed quod veniam blanditiis asperiores voluptatum iusto ex tenetur repellat saepe porro quaerat natus quos ipsum inventore enim! Tempora sint aliquam velit distinctio. Et magni exercitationem iste laboriosam sint animi similique facilis? Fugiat id nisi corrupti voluptatibus adipisci sed quia pariatur eius cupiditate, minima quaerat, expedita tempora placeat? Natus accusantium nisi nostrum libero quo ipsa maxime ipsum, in alias nemo ducimus dolor est magni expedita doloribus assumenda accusamus dolore qui enim placeat cupiditate itaque ipsam veritatis neque. Vel repellat soluta corrupti maxime tenetur a hic, est fugiat amet aut nesciunt repellendus ea ratione dolore eos in aliquam sunt placeat quae aliquid iure! Fugit repellendus animi beatae. Illo quisquam sed consequatur blanditiis fugiat nesciunt a dignissimos quasi, alias, nam, totam enim qui sint magnam maiores esse. Fuga aspernatur harum doloribus porro nobis quos sunt adipisci eveniet, inventore ab debitis, minus numquam voluptatem impedit saepe non in rerum consectetur sint? Provident tenetur a perspiciatis doloremque architecto placeat voluptatum officia officiis voluptas suscipit accusamus quia porro eaque quasi harum, ratione adipisci dicta aliquam quidem. Et consequatur ipsum tenetur laudantium minima aut omnis numquam voluptatibus velit, quibusdam nostrum deserunt quis beatae, error animi cupiditate, inventore laborum vel asperiores totam! Officia distinctio expedita, et nesciunt odio ab delectus rerum fugit cumque corporis ipsa ex illum quas deleniti quam officiis libero voluptatibus nulla ipsum ullam nemo! Laborum, assumenda quidem ex hic voluptatum, minus dignissimos ad excepturi et autem, nisi illo id voluptate culpa cumque delectus nemo vitae reprehenderit illum saepe sapiente vero fuga? Culpa, velit voluptates expedita optio quidem magnam obcaecati pariatur quo explicabo eveniet, odit omnis illum molestias corrupti laboriosam voluptate fuga exercitationem repellat laudantium molestiae sit quam. Esse cumque at architecto quas aliquid nisi minima eligendi reprehenderit totam nostrum, sint expedita in eum labore quis assumenda ex praesentium magni, quo nesciunt quod? Reiciendis et eaque, similique laborum voluptas eos nihil natus repudiandae nostrum sit temporibus modi mollitia odio quasi, magnam quam ut eius libero iure, reprehenderit architecto! Explicabo laborum nulla dolorem molestiae maiores incidunt, rerum quos ab modi? Natus consequatur accusantium sit magni, dolorem quasi debitis placeat reprehenderit quae nesciunt asperiores obcaecati, rem alias repellat corrupti quisquam fuga, officia at odit vero? Inventore dolores obcaecati consequuntur deserunt.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque beatae ut ad iste quam perferendis exercitationem. Explicabo quidem perspiciatis quis maiores nobis. Facilis et, rerum quidem alias cum eius sint quibusdam aliquid earum dolor dicta vel magnam officia distinctio quisquam. Reprehenderit aliquid repellat error architecto veritatis! Tenetur praesentium, ullam velit in quis similique minus doloribus illo provident quo adipisci distinctio ducimus repellendus animi accusamus dolorum neque. Veniam enim cupiditate deleniti omnis explicabo! Cum porro officia repudiandae voluptates? Neque quidem enim praesentium ipsum veritatis asperiores cum libero eveniet est ab molestiae voluptas exercitationem vel corporis perferendis facere facilis nisi ut debitis assumenda, odit repudiandae. Explicabo provident modi dolores reiciendis nam dignissimos ea vitae dolor minus voluptatem odio dolorum obcaecati rem deleniti earum beatae inventore perferendis, alias ullam aliquid? Alias iste molestiae earum explicabo distinctio vero dolorum, odio aperiam sed quod veniam blanditiis asperiores voluptatum iusto ex tenetur repellat saepe porro quaerat natus quos ipsum inventore enim! Tempora sint aliquam velit distinctio. Et magni exercitationem iste laboriosam sint animi similique facilis? Fugiat id nisi corrupti voluptatibus adipisci sed quia pariatur eius cupiditate, minima quaerat, expedita tempora placeat? Natus accusantium nisi nostrum libero quo ipsa maxime ipsum, in alias nemo ducimus dolor est magni expedita doloribus assumenda accusamus dolore qui enim placeat cupiditate itaque ipsam veritatis neque. Vel repellat soluta corrupti maxime tenetur a hic, est fugiat amet aut nesciunt repellendus ea ratione dolore eos in aliquam sunt placeat quae aliquid iure! Fugit repellendus animi beatae. Illo quisquam sed consequatur blanditiis fugiat nesciunt a dignissimos quasi, alias, nam, totam enim qui sint magnam maiores esse. Fuga aspernatur harum doloribus porro nobis quos sunt adipisci eveniet, inventore ab debitis, minus numquam voluptatem impedit saepe non in rerum consectetur sint? Provident tenetur a perspiciatis doloremque architecto placeat voluptatum officia officiis voluptas suscipit accusamus quia porro eaque quasi harum, ratione adipisci dicta aliquam quidem. Et consequatur ipsum tenetur laudantium minima aut omnis numquam voluptatibus velit, quibusdam nostrum deserunt quis beatae, error animi cupiditate, inventore laborum vel asperiores totam! Officia distinctio expedita, et nesciunt odio ab delectus rerum fugit cumque corporis ipsa ex illum quas deleniti quam officiis libero voluptatibus nulla ipsum ullam nemo! Laborum, assumenda quidem ex hic voluptatum, minus dignissimos ad excepturi et autem, nisi illo id voluptate culpa cumque delectus nemo vitae reprehenderit illum saepe sapiente vero fuga? Culpa, velit voluptates expedita optio quidem magnam obcaecati pariatur quo explicabo eveniet, odit omnis illum molestias corrupti laboriosam voluptate fuga exercitationem repellat laudantium molestiae sit quam. Esse cumque at architecto quas aliquid nisi minima eligendi reprehenderit totam nostrum, sint expedita in eum labore quis assumenda ex praesentium magni, quo nesciunt quod? Reiciendis et eaque, similique laborum voluptas eos nihil natus repudiandae nostrum sit temporibus modi mollitia odio quasi, magnam quam ut eius libero iure, reprehenderit architecto! Explicabo laborum nulla dolorem molestiae maiores incidunt, rerum quos ab modi? Natus consequatur accusantium sit magni, dolorem quasi debitis placeat reprehenderit quae nesciunt asperiores obcaecati, rem alias repellat corrupti quisquam fuga, officia at odit vero? Inventore dolores obcaecati consequuntur deserunt.</p>
+    </div>
+    <script src="67_script.js"></script>
+</body>
+</html>

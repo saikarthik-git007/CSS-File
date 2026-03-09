@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Table</title>
+    <style>
+        .table{
+            margin-top: 40px;
+            margin-left: 40px;
+            width: 600px;
+            border: 1px solid black;
+            
+
+            display: table;
+        }
+        .row{ /* td */
+            display: table-row;
+        }
+        .col{ /* tr*/
+            width: 600px;
+            border: 1px solid red;
+
+            display: table-cell;
+        }
+        .header{ /* thread */
+            background: orangered;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+
+            display: table-header-group;
+        }
+        .footer{ /* tfoot */
+            display: table-footer-group;
+        }
+        .caption{
+            display: table-caption;
+            text-align: center;
+            color: orange;
+            font-weight: bold;
+            font-size: 10px;
+        }
+        .col-group{ /* col-group */
+            display: table-column-group;
+        }
+        .tbl-col{ /* col */
+            display: table-column;
+        }
+        .col2{
+            width: 30px;
+            background: rgb(229, 171, 149);
+        }
+    </style>
+</head>
+<body>
+    <div class="table">
+        <div class="caption">
+            Sai Karthik
+        </div> 
+        <div class="col-group">
+            <div class="tbl-col">Col-1</div>
+            <div class="tbl-col col2">Col2</div>
+            <div class="tbl-col">Col-3</div>
+        </div>
+        <div class="header">
+            <div class="rows">
+                <div class="col">Name</div>
+                <div class="col">Age</div>
+                <div class="col">City</div>
+            </div>
+        </div>    
+        <div class="rows">
+            <div class="col">Sai</div>
+            <div class="col">21</div>
+            <div class="col">salem</div>
+        </div><div class="rows">
+            <div class="col">tamil</div>
+            <div class="col">21</div>
+            <div class="col">tiruvannamalai</div>
+        </div><div class="rows">
+            <div class="col">Gokul</div>
+            <div class="col">20</div>
+            <div class="col">chennai</div>
+        </div><div class="rows">
+            <div class="col">Pratyush</div>
+            <div class="col">21</div>
+            <div class="col">Chennai</div>
+        </div>
+        <div class="rows">
+            <div class="col">Darwin</div>
+            <div class="col">20</div>
+            <div class="col">Salem</div>
+        </div>
+        <div class="footer">
+            <div class="rows">
+                <div class="col">Total Students</div>
+                <div class="col"></div>
+                <div class="col">5</div>
+            </div>
+        </div>  
+    </div>
+</body>
+</html>

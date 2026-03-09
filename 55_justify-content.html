@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex wrap</title>
+    <link rel="stylesheet" href="CSS_File/base.css">
+    <style>
+        .container{
+            width: 1000px;
+            display: flex;
+            flex-direction: row;
+            /*
+            justify-content: flex-start;
+            justify-content: flex-end;
+            justify-content: center;
+            justify-content: space-around;
+            */
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+    <h2>Justify Content</h2>
+    <div class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+</body>
+</html>

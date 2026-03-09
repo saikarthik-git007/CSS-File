@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Light</title>
+    <!--<link rel="stylesheet" href="CSS_File/74_style.css">-->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            font-family: "Lobster", sans-serif;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+        }
+
+        /*
+        h1{
+            font-size: 150px;
+            color: #636e72;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+
+        h1:hover{
+            color: white;
+            text-shadow: 
+            0 0 5px #81ecec,
+            0 0 25px #81ecec,
+            0 0 50px #81ecec,
+            0 0 100px #81ecec;
+        }*/
+
+        h1{
+            font-size: 150px;
+            color: #636e72;
+            cursor: pointer;
+            transition: 0.5s;
+            animation: glow 0.5s ease infinite;
+        }
+
+        @keyframes glow {
+            from{
+                color: #636e72;
+            }
+            to{
+                color: white;
+                text-shadow: 
+                0 0 5px #81ecec,
+                0 0 25px #81ecec,
+                0 0 50px #81ecec,
+                0 0 100px #81ecec;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Tixon</h1>
+</body>
+</html>

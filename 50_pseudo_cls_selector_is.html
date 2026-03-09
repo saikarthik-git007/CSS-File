@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>is</title>
+    <style>
+        /*#d1 h2,
+        #d1 h3,
+        #d1 h4{
+            color: red;
+        }*/
+
+        #d1 :is(h2,h3,h4){
+            color: aqua;
+        }
+        /*#d1 h2,
+        #d2 h2{
+            color: red;
+        }*/
+
+        :is(#d1,#d2) h2{
+            color: brown;
+        }
+
+        :is(#d1,#d2) :is(h2,p){
+            color: blue;
+        }
+
+        :is(#d1,#d2) h2:hover{
+            color: burlywood;
+        }
+    </style>
+</head>
+<body>
+    <h1>:is CSS Pseudo Class Selector</h1>
+    <div id="d1">
+        <h2>H2 - heading One</h2>
+        <h3>H3 - Sub Heading 1</h3>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Excepturi ipsam enim, ut, facilis earum deserunt quisquam doloremque aspernatur asperiores unde minima id exercitationem est quidem. A blanditiis sapiente incidunt harum.</p>
+        <h4>H4 - Sub heading 2</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate placeat cupiditate a neque asperiores ab explicabo dicta doloremque at dolores.</p>
+    </div>
+    <hr>
+    <div id="d2">
+        <h2>H2 - Heading Two</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Est nesciunt necessitatibus quas, non quo numquam exercitationem quae optio, quidem dolorum, veniam voluptatibus tempora quos architecto. Excepturi earum quam eaque! Cupiditate?</p>
+
+    </div>
+    <hr>
+    <p><b>Outer</b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi sapiente earum enim temporibus culpa fugit, illum nisi quas perspiciatis veritatis quia atque quos quibusdam soluta!</p>
+</body>
+</html>

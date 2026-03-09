@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display table</title>
+    <style>
+        table{
+            border: 1px;
+        }
+        table tr:nth-last-of-type(exen){
+            background-color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <h3>Display Tables in css</h3>
+    <table
+    border: 1px;
+    padding: 8px;
+    >
+        <caption>Student Details</caption>
+        <colgroup>
+        <col style="width: 150px;">
+        <col style="width: 50px;">
+        <col>
+        </colgroup>
+        <thead>
+            <th>
+                <td>NAME</td>
+                <td>AGE</td>
+                <td>CITY</td>
+            </th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>RAM</td>
+                <td>25</td>
+                <td>chennai</td>
+            </tr>
+            <tr>
+                <td>sai</td>
+                <td>21</td>
+                <td rowspan="2">salem</td>
+            </tr>
+            <tr>
+                <td>darwin</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>tamil</td>
+                <td>21</td>
+                <td>tiruvannamalai</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Sai Karthik</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

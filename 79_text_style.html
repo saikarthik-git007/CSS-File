@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Style</title>
+    <!--<link rel="stylesheet" href="CSS_File/79_style.css">*/\\-->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: "Lato", sans-serif;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .test{
+            font-size: 50px;
+            color: #95a5a6;
+            display: inline-block;
+            -webkit-text-stroke-width: 0px;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .test:before{
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            left: 0;
+            content: attr(data-letters);
+            overflow: hidden;
+        }
+
+        .test.top:before{
+            color: #e84393;
+            transition: 1s ease-in-out;
+            height: 0;
+            z-index: 1;
+        }
+
+        .test.top:hover:before{
+            height: 100%;
+        }
+
+        /*---------------------------------------*/
+
+        .test.bottom{
+            color: #e84393;
+        }
+
+        .test.bottom:before{
+            color: #95a5a6;
+            height: 100%;
+            z-index: 1;
+            transition: 1s ease-in-out;
+        }
+
+        .test.bottom:hover::before{
+            height: 0;
+        }
+
+        /*---------------------------------------*/
+
+        .test.left::before{
+            color: #e84393;
+            transition: 1s ease-in-out;
+            width: 0;
+            z-index: 1;
+        }
+
+        .test.left:hover:before{
+            width: 100%;
+        }
+
+        /*---------------------------------------*/
+
+        .test.right{
+            color: #e84393;
+        }
+
+        .test.right::before{
+            color: #95a5a6;
+            width: 100%;
+            transition: 1s ease-in-out;
+            z-index: 1;
+        }
+
+        .test.right:hover::before{
+            width: 0;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="test top" data-letters="Tixon">Tixon</h1>
+    <h1 class="test bottom" data-letters="Tixon">Tixon</h1>
+    <h1 class="test left" data-letters="Tixon">Tixon</h1>
+    <h1 class="test right" data-letters="Tixon">Tixon</h1>
+</body>
+</html>

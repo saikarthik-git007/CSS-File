@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        #txt{
+            outline: none;
+            border: 3px solid red;
+        }
+
+        input[type="checkbox"]:checked{
+            box-shadow: 0 0 0 3px red;
+        }
+        input[type="text"]:enabled{
+            background-color: pink;
+        }
+        input[type="text"]:disabled{
+            background-color: red;
+        }
+        input[type="text"]:required{
+            background-color: green;
+        }
+        input[type="email"]:read-only{
+            background-color: gray;
+        }
+        input[type="email"]:read-write{
+            background-color: plum;
+        }
+        input[type="text"]:valid{
+            border: 3px solid green;
+        }
+        input[type="text"]:invalid{
+            border:3px solid red;
+        }
+        input[type="radio"]:default{
+            box-shadow: 0 0 0 3px green;
+        }
+        option:default{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>Form CSS Pseudo Class Selector</h1>
+    <span>Focus:</span>
+    <input type="text" id="txt">
+
+    <hr>
+
+    <span>Checkbox:</span>
+    <input type="checkbox" id="cricket">
+    <label for="cricket">Cricket</label>
+
+    <input type="checkbox" id="football">
+    <label for="football">Football</label>
+
+    <input type="checkbox" id="tennis">
+    <label for="tennis">Tennis</label>
+
+    <hr>
+    <span>Enabled: Disabled: Required: Optional:</span>
+    <br>
+    <input type="text" ><br>
+    <input type="text" disabled> <br>
+    <input type="text" required> <br>
+    <hr>
+
+    <span>Read-only: Read-Write: </span>
+    <input type="email">
+    <input type="email" readonly>
+    <hr>
+
+    <span>valid: Invalid: </span>
+    <input type="text" placeholder="Enter Your Name" pattern="[a-z]*">
+    <hr>
+
+    <span>Default: </span>
+    <input type="radio" name="gender" id="male" checked>
+    <label for="male">Male</label>
+    <input type="radio" name="gender" id="female">
+    <label for="female">Female</label>
+    <hr>
+
+    <select>
+        <option value="">Select</option>
+        <option value="C">C</option>
+        <option value="C++">C++</option>
+        <option value="JAVA">JAVA</option>
+        <option value="CSS" selected>CSS</option>
+    </select>
+</body>
+</html>

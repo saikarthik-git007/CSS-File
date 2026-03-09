@@ -1,0 +1,17 @@
+.container{
+    border: 5px solid black;
+    padding: 50px;
+}
+
+.box:nth-of-type(3n-1){
+            background-color: teal;
+            color: wheat;
+}
+.box{
+    background-color: red;
+    padding: 50px;
+    margin: 10px;
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+}

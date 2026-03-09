@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo element</title>
+    <style>
+        input::placeholder{
+            color: aqua;
+        }
+        p::selection{
+            color: white;
+            background-color: teal;
+        }
+        p::first-letter{
+            font-weight: bold;
+            font-size: 20px;
+            color: red;
+        }
+        p::first-line{
+            color: brown;
+        }
+        .box{
+            height: 200px;
+            width: 300px;
+            background: chocolate;
+            color: white;
+        }
+        .box::before{
+            content: '';
+            height: 20px;
+            width: 100%;
+            background: red;
+            display: block;
+        }   
+        .box::after{
+            content: '';
+            height: 20px;
+            width: 100%;
+            background: red;
+            display: block;
+        }  
+        </style>
+</head>
+<body>
+    <div class="box">pseudo elements</div>
+ 
+    <p>Lorem ipsum dolor sit amet sectetur adipisicing elit. Dolor, possimus voluptatem? Voluptates, iure laborum. Repellat dolores aperiam nulla placeat. Laudantium earum voluptatibus, accusamus ullam nulla voluptatum, harum laboriosam error praesentium illo esse et repellendus veniam facere voluptates voluptate deleniti commodi voluptatem rem, modi neque est natus vitae! A, ad? Sed. consectetur adipisicing elit. Dolor, possimus voluptatem? Voluptates, iure laborum. Repellat dolores aperiam nulla placeat. Laudantium earum voluptatibus, accusamus ullam nulla voluptatum, harum laboriosam error praesentium illo esse et repellendus veniam facere voluptates voluptate deleniti commodi voluptatem rem, modi neque est natus vitae! A, ad? Sed.</p>
+    
+    <p>Lorem ipsum dolor sit sectetur adipisicing elit. Dolor, possimus voluptatem? Voluptates, iure laborum. Repellat dolores aperiam nulla placeat. Laudantium earum voluptatibus, accusamus ullam nulla voluptatum, harum laboriosam error praesentium illo esse et repellendus veniam facere voluptates voluptate deleniti commodi voluptatem rem, modi neque est natus vitae! A, ad? Sed. amet consectetur adipisicing elit. Veniam obcaecati quasi vero, aliquam neque ipsam, asperiores totam, ducimus libero aliquid soluta magni in. Tempore quam vitae rem nihil nemo praesentium dolores. Consequatur voluptates eligendi, architecto similique, cum illo ut laudantium tempora sequi soluta repudiandae tempore incidunt quos reiciendis saepe est?</p>
+   
+    <input type="text" placeholder="Enter Name">
+   
+</body>
+</html>
+
+<!--
+
+    ::before
+    ::after
+    ::first-letter
+    ::first-line
+    ::selection
+    ::placeholder
+
+-->

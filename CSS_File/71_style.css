@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Lobster", sans-serif;
+    width: 100vw;
+    height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #636e72 ;
+}
+
+h1{
+    font-size: 100px;
+    font-weight: 600;
+    background-color: #fff;
+    background: #020024;
+    background: linear-gradient(130deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 80%);
+    color: transparent;
+    background-clip: text;
+    background-size: 500% 500%;
+    animation: animatedText 2s ease infinite;
+}
+
+@keyframes animatedText {
+    0%{
+        background-position: 0%;
+    }
+    50%{
+        background-position: 100%;
+    }
+    100%{
+        background-position: 0%;
+    }
+}

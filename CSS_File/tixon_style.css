@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400; 500;600;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+.tixon{
+    width: 100vw;
+    height: 100vh;
+    background: white;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tixon-logo{
+    top: 0;
+    left: 0;
+    width: 100px;
+    height: 40px;
+    margin-top: 5px;
+    margin-left: 15px;
+}
+
+.nav-links ul{
+    display: flex;
+}
+
+.nav-links ul li{
+    list-style: none;
+}
+
+.nav-links ul li a{
+    text-decoration: none;
+    padding: 6px 11px;
+    display: block;
+    font-size: 11px;
+    margin-right: 15px;
+}
+
+.bar-1{
+    border: 1px solid #95a5a6;
+    border-radius: 50px;
+    background: #833AB4;
+    background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+    color: #fff;
+    outline: none;
+}
+
+.bar-2{
+    border: 1px solid #95a5a6;
+    border-radius: 50px;
+    color: black;
+}
+
+.bar-3{
+    border: 1px solid #95a5a6;
+    border-radius: 50px;
+    color: #fff;
+    background-color: black;
+}
+
+.search-bar{
+    width: 600px;
+    height: 50px;
+    margin-left: 15px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.search-text{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    padding: 20px 60px;
+    outline: none;
+    border: none;
+    background-color: #f1f2f6;
+    font-size: 20px;
+    border-radius: 20px;
+}
+
+.btn{
+    margin: 2px 0px 0px 2px;
+    width: 50px;
+    height: 90%;
+    margin-right: 550px;
+    z-index: 1;
+    border: none;
+    outline: none;
+    background-color: #f1f2f6;
+    color: #95a5a6;
+    border-radius:  20px 0 0 20px;
+}
+
+.search-text:hover{
+    border: 2px solid black;
+}
+
+.search-bar .btn:hover{
+    background-color: #bdc3c7;
+}
+

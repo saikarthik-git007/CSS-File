@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinators Selectors</title>
+    <style>
+        /*.box p{  /* 1. Descendant 
+            color: red;
+        }
+        .box p span{  /* 1. Descendant 
+            color: blue;
+            font-weight: bold;
+        }*/
+
+
+        /*.box>p{         2. Direct Child
+            color: red;
+        }
+        .box+p{         3. Adjacent Sibling
+            color: green;
+        }*/
+
+
+        .box ~p{
+            color: blue;
+        }
+
+    </style>
+</head>
+<body>
+    <!--<div class="box">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officiis dolore corrupti, optio expedita commodi quia.</p>
+        <p>Lorem ipsum dolor <span> Sai </span>sit, amet consectetur adipisicing elit. Officiis dolore corrupti, optio expedita commodi quia.</p>
+    </div>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officiis dolore corrupti, optio expedita commodi quia.</p>
+    1. Descendant
+    -->
+
+    <!--
+    <div class="box">
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi consequatur reiciendis minus officiis. Laudantium quos ratione ab sunt dolores dolorem assumenda nihil omnis, mollitia, beatae, obcaecati recusandae iusto debitis ex iste? Harum a alias minus maiores deleniti, distinctio ducimus explicabo. Nemo iure amet, nisi sint dolorum aperiam? Commodi, aut quasi.</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi consequatur reiciendis minus officiis. Laudantium quos ratione ab sunt dolores dolorem assumenda nihil omnis, mollitia, beatae, obcaecati recusandae iusto debitis ex iste? Harum a alias minus maiores deleniti, distinctio ducimus explicabo. Nemo iure amet, nisi sint dolorum aperiam? Commodi, aut quasi.</p>
+        <div class="inner">
+            <p>Inner Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi consequatur reiciendis minus officiis. Laudantium quos ratione ab sunt dolores dolorem assumenda nihil omnis, mollitia, beatae, obcaecati recusandae iusto debitis ex iste? Harum a alias minus maiores deleniti, distinctio ducimus explicabo. Nemo iure amet, nisi sint dolorum aperiam? Commodi, aut quasi.</p>
+        </div>
+    </div>
+    <p>outer Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi consequatur reiciendis minus officiis. Laudantium quos ratione ab sunt dolores dolorem assumenda nihil omnis, mollitia, beatae, obcaecati recusandae iusto debitis ex iste? Harum a alias minus maiores deleniti, distinctio ducimus explicabo. Nemo iure amet, nisi sint dolorum aperiam? Commodi, aut quasi.</p>
+    -->
+
+
+    <h1>General Sibling</h1>
+    <div class="box">
+        <p>box - - Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, quia porro neque praesentium omnis iure tempore natus ipsam officiis placeat quisquam consequuntur? Praesentium nisi dolorum neque ut quae voluptatibus facilis, fugit dolore accusamus earum ratione est aut. Beatae illum dolore pariatur non, reiciendis, aliquam et dolor eius tempora adipisci qui.</p>
+        <p>box - - Lorem ipsum dolor sit <span>Sai</span>amet consectetur adipisicing elit. Iste, quia porro neque praesentium omnis iure tempore natus ipsam officiis placeat quisquam consequuntur? Praesentium nisi dolorum neque ut quae voluptatibus facilis, fugit dolore accusamus earum ratione est aut. Beatae illum dolore pariatur non, reiciendis, aliquam et dolor eius tempora adipisci qui.</p>
+    </div>
+    <p>inner Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, quia porro neque praesentium omnis iure tempore natus ipsam officiis placeat quisquam consequuntur? Praesentium nisi dolorum neque ut quae voluptatibus facilis, fugit dolore accusamus earum ratione est aut. Beatae illum dolore pariatur non, reiciendis, aliquam et dolor eius tempora adipisci qui.</p>
+    <p>inner Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, quia porro neque praesentium omnis iure tempore natus ipsam officiis placeat quisquam consequuntur? Praesentium nisi dolorum neque ut quae voluptatibus facilis, fugit dolore accusamus earum ratione est aut. Beatae illum dolore pariatur non, reiciendis, aliquam et dolor eius tempora adipisci qui.</p>
+    <div class="box2">
+        <p>box2 - - outer Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, quia porro neque praesentium omnis iure tempore natus ipsam officiis placeat quisquam consequuntur? Praesentium nisi dolorum neque ut quae voluptatibus facilis, fugit dolore accusamus earum ratione est aut. Beatae illum dolore pariatur non, reiciendis, aliquam et dolor eius tempora adipisci qui.</p>
+    </div>
+</body>
+</html>
+
+<!--
+
+Combinators Selectors
+    1. Descendant
+    2. Direct Child
+    3. Adjacent Sibling
+    4. General Sibling
+
+-->

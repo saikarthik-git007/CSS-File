@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nth-of-type and nth-last-of-type</title>
+    <style>
+        p:nth-of-type(1){
+            color: red;
+        }
+        p:nth-last-of-type(1){
+            color: blue;
+        }
+        li:nth-of-type(1){
+            color: red;
+        }
+        li:nth-last-of-type(1){
+            color: blue;
+        }
+        .l2 li:nth-of-type(odd){
+            color: brown;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Pseudo Class Selector | :nth-of-type | :nth-last-of-type</h1>
+    <ul class="l1">
+        <li>item-1</li>
+        <li>item-2</li>
+        <li>item-3</li>
+        <li>item-4</li>
+        <li>item-5</li>
+    </ul>
+    <ul class="l2">
+        <li>item-1</li>
+        <li>item-2</li>
+        <li>item-3</li>
+        <li>item-4</li>
+        <li>item-5</li>
+    </ul>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloremque a quaerat voluptatem quisquam fuga deserunt dolores velit odit, earum est.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloremque a quaerat voluptatem quisquam fuga deserunt dolores velit odit, earum est.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloremque a quaerat voluptatem quisquam fuga deserunt dolores velit odit, earum est.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloremque a quaerat voluptatem quisquam fuga deserunt dolores velit odit, earum est.</p>
+</body>
+</html>

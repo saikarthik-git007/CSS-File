@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Background</title>
+    <!--<link rel="stylesheet" href="CSS_File/70_style.css">-->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400; 500;600;700;800&display=swap');
+
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            font-family: 'Poppins', sans-serif;
+            width: 100vw;
+            height: 100vh;
+            background: #2A7B9B;
+            background: linear-gradient(80deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+            background-size: 400% 400%;
+            animation: animatedBg 2s ease-in-out infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @keyframes animatedBg {
+            0%{
+                background-position: 0%;
+            }   
+            50%{
+                background-position: 100%;
+            } 
+            100%{
+                background-position: 0%;
+            }
+        }
+
+        .card{
+            width: 400px;
+            height: 250px;
+            background-color: #fff;
+            box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+            border-radius: 5px;
+            font-size: 25px;
+            font-weight: 800;
+            text-align: center;
+            line-height: 250px;
+            color: rgba(42, 123, 155, 1);
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        Welcome to Tixon
+    </div>
+</body>
+</html>
